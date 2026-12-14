@@ -1,0 +1,104 @@
+REFERENCE RESULTS ONLY — computed using SQLite with the original data. Run in MySQL Workbench for submission. Decimal display may differ.
+customers: 10 records
+events: 5 records
+ticket_types: 10 records
+bookings: 10 records
+booking_details: 15 records
+payments: 10 records
+
+Query 1 – Promotional campaign
+event_id | event_name | category | venue | event_date
+1 | Mumbai Music Live | Music | BKC Grounds | 2027-01-10
+2 | City Cricket Night | Sports | Wankhede Stadium | 2027-01-15
+
+Query 2 – Affordable ticket recommendations
+ticket_type_id | event_id | type_name | price | available_tickets
+9 | 5 | General | 1000 | 85
+3 | 2 | General | 1500 | 113
+1 | 1 | General | 2000 | 93
+7 | 4 | General | 2500 | 96
+
+Query 3 – Card payment settlement
+payment_id | booking_id | payment_method | amount
+2 | 2 | Card | 12000
+5 | 5 | Card | 8000
+8 | 8 | Card | 4500
+
+Query 4 – Financial performance analysis
+total_transactions | total_revenue | average_transaction | highest_transaction
+9 | 70500 | 7833.333333333333 | 17000
+
+Query 5 – Ticket inventory analysis
+total_capacity | tickets_available | tickets_sold | sold_percentage
+720 | 685 | 35 | 4.861111111111111
+
+Query 6 – Customer loyalty analysis
+customer_id | name | total_bookings | total_spending
+2 | Priya Shah | 2 | 16500
+1 | Rahul Mehta | 2 | 16000
+
+Query 7 – High-revenue event analysis
+event_id | event_name | tickets_sold | total_revenue
+4 | Indie Music Festival | 6 | 22000
+1 | Mumbai Music Live | 8 | 19000
+2 | City Cricket Night | 9 | 16500
+
+Query 8 – Customer booking receipt
+booking_id | name | event_name | type_name | quantity | unit_price | total_price
+6 | Karan Singh | Indie Music Festival | General | 2 | 2500 | 5000
+6 | Karan Singh | Indie Music Festival | VIP | 2 | 6000 | 12000
+
+Query 9 – Failed payment investigation
+customer_id | name | email | phone | booking_id | status | amount | payment_method
+8 | Ananya Roy | ananya.roy@example.com | 9000000008 | 10 | Cancelled | 10000 | UPI
+
+Query 10 – Inactive customer identification
+customer_id | name | email | phone
+9 | Dev Kapoor | dev.kapoor@example.com | 9000000009
+10 | Meera Joshi | meera.joshi@example.com | 9000000010
+
+Query 11 – Premium ticket pricing analysis
+event_name | type_name | price | available_tickets
+Indie Music Festival | VIP | 6000 | 38
+Mumbai Music Live | VIP | 5000 | 49
+City Cricket Night | Premium | 3000 | 58
+
+Query 12 – High-value customer identification
+name | booking_id | amount | payment_method
+Karan Singh | 6 | 17000 | Net Banking
+Priya Shah | 2 | 12000 | Card
+Rahul Mehta | 1 | 11000 | UPI
+Neha Rao | 5 | 8000 | Card
+
+Optional alternative to query 5
+total_capacity | tickets_available | tickets_sold
+720 | 685 | 35
+
+Optional alternative to query 6
+customer_id | total_bookings
+1 | 2
+2 | 2
+
+Optional alternative to query 7
+event_id | tickets_sold
+1 | 8
+2 | 9
+3 | 6
+4 | 6
+5 | 6
+
+Optional alternative to query 8
+type_name | quantity | unit_price
+General | 2 | 2500
+VIP | 2 | 6000
+
+Optional alternative to query 9
+booking_id | status | amount
+10 | Cancelled | 10000
+
+Optional alternative to query 12
+booking_id | amount | payment_method
+6 | 17000 | Net Banking
+2 | 12000 | Card
+1 | 11000 | UPI
+5 | 8000 | Card
